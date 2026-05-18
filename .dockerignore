@@ -1,0 +1,34 @@
+# Version control
+.git
+.gitignore
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python caching & environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local files not needed in production
+quikr_car.csv
+car.py
+.github/
+README.md
+Dockerfile
+Jenkinsfile
+docker-compose.yml
+
+# OS files
+.DS_Store
+Thumbs.db
