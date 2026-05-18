@@ -63,7 +63,7 @@ pipeline {
 
         stage('Docker Hub Push') {
             when {
-                branch 'master' // Only push to registry on master branch commits
+                branch 'main' // Only push to registry on main branch commits
             }
             steps {
                 echo 'Logging in to Docker Hub and pushing image...'

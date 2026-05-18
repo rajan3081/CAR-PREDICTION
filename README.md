@@ -92,7 +92,7 @@ The project includes a declarative `Jenkinsfile` that defines a full software de
 2. **Python Validation**: Runs syntax & structural integrity checks on your Streamlit application script.
 3. **Build Image**: Packages the application into a Docker image with an incremental tag based on the Jenkins build number.
 4. **Test Docker Container**: Spins up a temporary staging container on port `8502` and tests its health endpoint `/_stcore/health`. If the test fails, the build fails, and the container is torn down.
-5. **Docker Hub Push**: Authenticates using Jenkins credentials and pushes the image to Docker Hub under `rajan3081/car-price-predictor-streamlit` (master branch only).
+5. **Docker Hub Push**: Authenticates using Jenkins credentials and pushes the image to Docker Hub under `rajan3081/car-price-predictor-streamlit` (main branch only).
 6. **Local Deployment**: Replaces the old running production container with the new version seamlessly on port **8501**.
 
 ---
@@ -162,7 +162,7 @@ The project includes a declarative `Jenkinsfile` that defines a full software de
    - **SCM**: `Git`
    - **Repository URL**: `https://github.com/rajan3081/CAR-PREDICTION.git`
    - **Credentials**: None (if public) or add your GitHub token if private.
-   - **Branch Specifier**: `*/master` (or `*/main`)
+   - **Branch Specifier**: `*/main`
    - **Script Path**: `car_price_predictor/Jenkinsfile` *(Since the repository contains the project subfolder)*
 6. Click **Save**.
 
